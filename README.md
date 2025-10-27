@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hi, I'm Iftekhar Abdullah  
 
-<!--
-**Iftekhar-Abdullah/Iftekhar-Abdullah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Python developer and data enthusiast focused on **data cleaning, analysis, and automation**.  
+I build clean, reproducible workflows using **Pandas, Matplotlib, and Jupyter Notebooks**, supported by **logging** and good project structure.  
 
-Here are some ideas to get you started:
+### 🧠 What I Do
+- Clean messy datasets and automate reporting  
+- Analyze and visualize business data  
+- Write clear, maintainable Python code  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 Featured Projects
+🔹 [Sales Data Analysis](https://github.com/<your-username>/Sales-Data-Analysis)  
+Automated sales cleaner and analyzer — handles missing data, logs the process, and visualizes sales performance.  
+
+🔹 [Netflix Data Analysis](https://github.com/<your-username>/Netflix-Data-Analysis)  
+Data-driven exploration of Netflix shows and movies — visualized trends in content type, countries, and genres using Python and Matplotlib.  
+
+---
+
+### 🧰 Tech Stack
+`Python` · `Pandas` · `Matplotlib` · `Jupyter` · `Logging` · `Git/GitHub`
+
+📫 **Reach me for data cleaning, automation, or analysis work!**
